@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Built-By: gauta
+Build-Jdk: 21.0.8
+Implementation-Title: springmvctest
+Implementation-Version: 0.0.1-SNAPSHOT
+Implementation-Vendor-Id: project
+Implementation-URL: https://projects.spring.io/spring-boot/#/spring-boot
+ -starter-parent/springmvctest
+Created-By: Maven Integration for Eclipse
+
